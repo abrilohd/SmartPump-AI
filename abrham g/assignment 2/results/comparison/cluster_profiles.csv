@@ -1,0 +1,31 @@
+algorithm,algorithm_key,cluster,n_students,share_of_students,attendance_rate,study_hours_per_week,assignment_completion_rate,class_participation,learning_platform_activity,quiz_average,resource_usage,interaction_frequency
+K-Means,01_kmeans,0,143,0.2383,89.73,17.03,91.61,7.77,78.22,81.94,75.99,7.56
+K-Means,01_kmeans,1,136,0.2267,66.17,4.88,49.07,7.52,72.86,52.79,51.93,7.59
+K-Means,01_kmeans,2,169,0.2817,85.39,14.27,88.01,2.6,54.24,79.03,60.94,2.41
+K-Means,01_kmeans,3,152,0.2533,42.67,3.87,30.99,1.95,22.26,38.55,20.95,1.86
+K-Medoids (PAM),02_kmedoids,0,146,0.2433,89.8,17.16,91.75,7.67,78.04,82.04,75.84,7.48
+K-Medoids (PAM),02_kmedoids,1,136,0.2267,66.42,4.91,49.33,7.55,73.03,52.94,51.93,7.61
+K-Medoids (PAM),02_kmedoids,2,165,0.275,85.24,14.13,87.9,2.56,53.83,78.92,60.87,2.37
+K-Medoids (PAM),02_kmedoids,3,153,0.255,42.74,3.88,31.06,1.97,22.46,38.65,21.13,1.87
+Agglomerative (Ward),03_agglomerative,0,138,0.23,65.99,4.87,48.92,7.51,72.71,52.29,52.31,7.57
+Agglomerative (Ward),03_agglomerative,1,142,0.2367,89.58,16.82,91.35,7.78,77.98,81.85,75.34,7.52
+Agglomerative (Ward),03_agglomerative,2,170,0.2833,85.56,14.45,88.28,2.6,54.33,79.2,61.09,2.47
+Agglomerative (Ward),03_agglomerative,3,150,0.25,42.49,3.87,30.85,1.92,22.0,38.73,20.74,1.82
+Divisive (bisecting),04_divisive,0,181,0.3017,45.45,3.51,32.56,2.65,28.87,39.54,23.4,2.62
+Divisive (bisecting),04_divisive,1,174,0.29,85.77,14.5,88.33,2.68,54.77,79.36,61.36,2.49
+Divisive (bisecting),04_divisive,2,109,0.1817,67.96,5.84,51.67,7.89,75.61,55.16,56.61,7.9
+Divisive (bisecting),04_divisive,3,136,0.2267,89.62,16.94,91.66,7.83,78.28,81.87,75.96,7.62
+DBSCAN,05_dbscan,0,131,0.2183,66.15,4.76,49.69,7.59,73.15,52.54,52.78,7.6
+DBSCAN,05_dbscan,1,304,0.5067,87.43,15.64,90.04,4.93,65.31,80.47,67.85,4.76
+DBSCAN,05_dbscan,2,142,0.2367,42.35,3.6,30.5,1.93,21.32,38.55,19.94,1.74
+HDBSCAN,06_hdbscan,0,305,0.5083,87.5,15.59,89.95,4.95,65.23,80.47,67.82,4.75
+HDBSCAN,06_hdbscan,1,126,0.21,42.37,3.53,30.03,1.93,21.17,38.79,19.61,1.68
+HDBSCAN,06_hdbscan,2,114,0.19,65.85,4.7,49.2,7.69,73.06,52.62,52.7,7.68
+Gaussian Mixture Model,07_gaussian_mixture,0,139,0.2317,89.58,16.92,91.57,7.79,77.91,81.8,75.81,7.56
+Gaussian Mixture Model,07_gaussian_mixture,1,139,0.2317,66.24,4.92,49.33,7.54,72.76,52.56,52.13,7.61
+Gaussian Mixture Model,07_gaussian_mixture,2,171,0.285,85.73,14.47,88.34,2.62,54.67,79.36,61.23,2.45
+Gaussian Mixture Model,07_gaussian_mixture,3,151,0.2517,42.57,3.89,30.92,1.93,22.21,38.83,20.93,1.83
+Spectral Clustering,08_spectral,0,172,0.2867,85.26,14.22,87.86,2.65,54.3,78.83,60.81,2.44
+Spectral Clustering,08_spectral,1,135,0.225,90.17,17.37,92.24,7.78,78.37,82.58,76.66,7.62
+Spectral Clustering,08_spectral,2,148,0.2467,42.23,3.8,30.68,1.89,21.86,38.55,20.64,1.79
+Spectral Clustering,08_spectral,3,145,0.2417,66.61,5.13,50.02,7.48,72.35,53.11,52.07,7.53

@@ -1,0 +1,11 @@
+# Core numerical stack
+numpy>=2.0,<3
+pandas>=2.2,<4
+scipy>=1.13,<2
+
+# Clustering algorithms and metrics
+scikit-learn>=1.5,<2
+
+# Visualization
+matplotlib>=3.9,<4
+seaborn>=0.13,<1

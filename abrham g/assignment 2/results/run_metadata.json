@@ -1,0 +1,43 @@
+{
+  "generated_at": "2026-12-10T12:33:39",
+  "dataset": "data\\student_engagement.csv",
+  "dataset_sha256": "efea6835e09e7d87dc614e9b99b9eeb22ac457ae1536fe933c3d6328d61a5243",
+  "n_students": 600,
+  "feature_columns": [
+    "attendance_rate",
+    "study_hours_per_week",
+    "assignment_completion_rate",
+    "class_participation",
+    "learning_platform_activity",
+    "quiz_average",
+    "resource_usage",
+    "interaction_frequency"
+  ],
+  "run_config": {
+    "random_seed": 42,
+    "n_clusters": 4,
+    "kmeans_n_init": 25,
+    "kmeans_max_iter": 300,
+    "kmedoids_max_iter": 100,
+    "agglomerative_linkage": "ward",
+    "divisive_max_iter": 100,
+    "dbscan_eps": 1.2,
+    "dbscan_min_samples": 8,
+    "hdbscan_min_cluster_size": 20,
+    "hdbscan_min_samples": 5,
+    "gmm_covariance_type": "full",
+    "gmm_n_init": 5,
+    "gmm_reg_covar": 1e-06,
+    "spectral_assign_labels": "kmeans",
+    "metric_decimals": 4
+  },
+  "python_version": "3.14.2",
+  "library_versions": {
+    "numpy": "2.4.2",
+    "pandas": "3.0.0",
+    "matplotlib": "3.10.8",
+    "seaborn": "0.13.2",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1"
+  }
+}

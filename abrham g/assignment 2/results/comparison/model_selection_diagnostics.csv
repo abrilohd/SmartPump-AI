@@ -1,0 +1,13 @@
+method,k,inertia,silhouette,bic
+K-Means,2,2477.7064,0.4316,
+Gaussian Mixture,2,,0.3922,8182.4834
+K-Means,3,1614.1668,0.4222,
+Gaussian Mixture,3,,0.4216,8176.9084
+K-Means,4,1067.3072,0.4484,
+Gaussian Mixture,4,,0.4419,8230.1231
+K-Means,5,994.2473,0.3783,
+Gaussian Mixture,5,,0.3528,8417.4993
+K-Means,6,931.5735,0.3017,
+Gaussian Mixture,6,,0.2695,8556.1681
+K-Means,7,876.5402,0.2255,
+Gaussian Mixture,7,,0.1851,8447.6536

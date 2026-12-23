@@ -1,0 +1,2 @@
+algorithm_key,algorithm,family,n_clusters,n_noise,n_clustered,silhouette,davies_bouldin,calinski_harabasz,valid_metrics,explanation
+03_agglomerative,Agglomerative (Ward),Hierarchical,4,0,600,0.4412,0.8485,679.3343,True,Metrics computed on all 600 observations.

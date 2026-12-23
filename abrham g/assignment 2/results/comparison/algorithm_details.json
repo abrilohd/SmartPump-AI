@@ -1,0 +1,117 @@
+{
+  "01_kmeans": {
+    "algorithm": "K-Means",
+    "family": "Centroid-based",
+    "notes": "Euclidean distance in standardized feature space; k fixed for a like-for-like comparison.",
+    "parameters_and_diagnostics": {
+      "inertia": 1067.3071907794283,
+      "n_iter": 10,
+      "n_restarts": 25
+    }
+  },
+  "02_kmedoids": {
+    "algorithm": "K-Medoids (PAM)",
+    "family": "Centroid-based",
+    "notes": "PAM (BUILD + SWAP) on Euclidean distances; each cluster is represented by a real observation.",
+    "parameters_and_diagnostics": {
+      "medoid_indices": [
+        515,
+        394,
+        227,
+        173
+      ],
+      "total_medoid_distance": 831.0352,
+      "n_swap_iterations": 4,
+      "medoid_student_ids": [
+        "S516",
+        "S395",
+        "S228",
+        "S174"
+      ]
+    }
+  },
+  "03_agglomerative": {
+    "algorithm": "Agglomerative (Ward)",
+    "family": "Hierarchical",
+    "notes": "Ward linkage on Euclidean distances; greedy merges, so early merges are never undone.",
+    "parameters_and_diagnostics": {
+      "linkage": "ward",
+      "n_leaves": 600
+    }
+  },
+  "04_divisive": {
+    "algorithm": "Divisive (bisecting)",
+    "family": "Hierarchical",
+    "notes": "Greedy top-down splitting: largest-SSE cluster is bisected with 2-means at each step.",
+    "parameters_and_diagnostics": {
+      "n_splits": 3,
+      "split_history": [
+        {
+          "split_cluster": 0,
+          "cluster_size": 600,
+          "cluster_sse": 4800.0,
+          "first_child_size": 181,
+          "second_child_size": 419
+        },
+        {
+          "split_cluster": 1,
+          "cluster_size": 419,
+          "cluster_sse": 1949.1106,
+          "first_child_size": 174,
+          "second_child_size": 245
+        },
+        {
+          "split_cluster": 2,
+          "cluster_size": 245,
+          "cluster_sse": 888.3347,
+          "first_child_size": 109,
+          "second_child_size": 136
+        }
+      ]
+    }
+  },
+  "05_dbscan": {
+    "algorithm": "DBSCAN",
+    "family": "Density-based",
+    "notes": "eps and min_samples were chosen from the 8-nearest-neighbour distance distribution; sparse observations are labelled as noise.",
+    "parameters_and_diagnostics": {
+      "eps": 1.2,
+      "min_samples": 8,
+      "n_core_samples": 464
+    }
+  },
+  "06_hdbscan": {
+    "algorithm": "HDBSCAN",
+    "family": "Density-based",
+    "notes": "Excess-of-mass cluster selection; soft membership probabilities are available, but hard labels are used for evaluation.",
+    "parameters_and_diagnostics": {
+      "min_cluster_size": 20,
+      "min_samples": 5,
+      "mean_membership_probability": 0.9075
+    }
+  },
+  "07_gaussian_mixture": {
+    "algorithm": "Gaussian Mixture Model",
+    "family": "Model-based",
+    "notes": "Full-covariance mixture fitted with EM; hard labels are the most probable components.",
+    "parameters_and_diagnostics": {
+      "covariance_type": "full",
+      "bic": 8230.1231,
+      "aic": 7443.0727,
+      "converged": true,
+      "n_iter": 4,
+      "mean_max_posterior": 0.995,
+      "n_low_confidence": 1
+    }
+  },
+  "08_spectral": {
+    "algorithm": "Spectral Clustering",
+    "family": "Graph-based",
+    "notes": "RBF affinity with a median-distance kernel width; the final partition is produced by K-Means in the spectral embedding.",
+    "parameters_and_diagnostics": {
+      "affinity": "rbf",
+      "gamma": 0.037359,
+      "assign_labels": "kmeans"
+    }
+  }
+}

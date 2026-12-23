@@ -1,0 +1,2 @@
+algorithm_key,algorithm,family,n_clusters,n_noise,n_clustered,silhouette,davies_bouldin,calinski_harabasz,valid_metrics,explanation
+07_gaussian_mixture,Gaussian Mixture Model,Model-based,4,0,600,0.4419,0.8428,681.7372,True,Metrics computed on all 600 observations.
