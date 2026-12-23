@@ -17,14 +17,14 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from src.feature_engineering import (
+from Group_Assignment_1.src.feature_engineering import (
     ALL_STATISTICS,
     DEFAULT_STATS,
     PRIORITY_SENSORS,
     extract_cycle_features,
     generate_feature_metadata,
 )
-from src.preprocessing import load_sensor
+from Group_Assignment_1.src.preprocessing import load_sensor
 
 RAW_DIR = Path("data/raw")
 

@@ -660,8 +660,8 @@ def run_secondary_full_cycle_experiment(
     pd.DataFrame
         Evaluation results table on the full cycle test set.
     """
-    from preprocessing import split_cycle_data
-    from feature_engineering import load_processed_dataset
+    from Group_Assignment_1.src.preprocessing import split_cycle_data
+    from Group_Assignment_1.src.feature_engineering import load_processed_dataset
 
     print("\n[train] Running Secondary Experiment: Full-Cycle Classification (2,205 cycles)...")
     X_full, y_full, meta_full = load_processed_dataset(PROCESSED_DIR, dataset_type="full")
@@ -875,8 +875,8 @@ def run_full_experiment_suite(
     dict
         Complete summary of experimental results.
     """
-    from preprocessing import split_cycle_data
-    from feature_engineering import load_processed_dataset
+    from Group_Assignment_1.src.preprocessing import split_cycle_data
+    from Group_Assignment_1.src.feature_engineering import load_processed_dataset
 
     eval_dir = results_dir / "evaluation"
     viz_dir = results_dir / "visualizations"
@@ -1039,7 +1039,7 @@ def make_train_test_split(
     random_state: int = RANDOM_STATE,
 ) -> Tuple[pd.DataFrame, pd.DataFrame, pd.Series, pd.Series]:
     """Legacy cycle-level split preserved for backward compatibility."""
-    from preprocessing import split_cycle_data
+    from Group_Assignment_1.src.preprocessing import split_cycle_data
     val_ratio = test_size / 2.0
     splits = split_cycle_data(
         X, y, train_size=(1.0 - test_size), val_size=val_ratio, test_size=val_ratio, random_state=random_state

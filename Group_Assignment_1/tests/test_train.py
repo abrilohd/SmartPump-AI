@@ -22,15 +22,15 @@ import pandas as pd
 import pytest
 from sklearn.pipeline import Pipeline
 
-from src.train import (
+from Group_Assignment_1.src.train import (
     CLASS_CODES,
     CLASS_NAMES,
     build_model_pipelines,
     evaluate_predictions,
     save_model_artifacts,
 )
-from src.feature_engineering import load_processed_dataset
-from src.preprocessing import split_cycle_data
+from Group_Assignment_1.src.feature_engineering import load_processed_dataset
+from Group_Assignment_1.src.preprocessing import split_cycle_data
 
 PROCESSED_DIR = Path("data/processed")
 

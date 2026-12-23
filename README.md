@@ -2,7 +2,7 @@
 
 **Intelligent Hydraulic Pump Condition Monitoring and Internal Leakage Classification Using Machine Learning**
 
-*Classwork 3.12 — Group Machine Learning Project*
+*Classwork 3.12 - Group Machine Learning Project*
 
 ## Team Members
 

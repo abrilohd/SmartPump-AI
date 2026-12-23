@@ -18,7 +18,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from src.preprocessing import (
+from Group_Assignment_1.src.preprocessing import (
     TOTAL_CYCLES,
     EXPECTED_SHAPES,
     load_profile,

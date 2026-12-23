@@ -12,7 +12,7 @@ from unittest.mock import MagicMock, patch
 import pandas as pd
 import pytest
 
-from src.uci_loader import (
+from Group_Assignment_1.src.uci_loader import (
     EXPECTED_RAW_FILES,
     UCI_DATASET_ID,
     UCI_DATASET_NAME,
