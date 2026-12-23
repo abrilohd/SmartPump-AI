@@ -1,4 +1,4 @@
-# SmartPump AI 🔧
+# SmartPump AI 
 
 **Intelligent Hydraulic Pump Condition Monitoring and Internal Leakage Classification Using Machine Learning**
 
